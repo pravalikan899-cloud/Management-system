@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>🏠 Dashboard</h2>
+
+<p><b>Total Employees:</b> {{ total_employees }}</p>
+<p><b>Total Departments:</b> {{ total_departments }}</p>
+<p><b>Total Present Today:</b> {{ total_present }}</p>
+
+<h3>Features:</h3>
+<ul>
+  <li>Manage Employees</li>
+  <li>Track Attendance</li>
+  <li>Organize Departments</li>
+  <li>Contact Admin</li>
+</ul>
+{% endblock %}
